@@ -1,0 +1,38 @@
+html {
+	background-color: black;
+}
+
+head {
+	position: fixed;
+}
+
+
+h1 {
+	font-family: Arial;
+	font-size: 75px;
+	text-align: center;
+}
+h2 {
+text-align: center;
+margin-top: 30%;
+font-size: 30px;
+}
+a:link {
+	font-family: sans-serif;
+	color: red;
+	text-decoration: underline;
+	}
+   a:visited {
+	color: darkred;
+	}
+   a:hover {
+	color: cyan;
+	text-decoration: none;
+   }
+
+  ul {
+	position: fixed;
+	top: 0;
+	width: 100%;
+  }
+

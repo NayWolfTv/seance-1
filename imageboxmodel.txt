@@ -1,0 +1,9 @@
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="">
+      <img src="" alt="" width="auto" height="auto">
+    </a>
+    <div class="desc">
+    </div>
+  </div>
+</div>

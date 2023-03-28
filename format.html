@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+  <meta charset="UTF-8">
+<head>
+<script src="https://kit.fontawesome.com/0937c4cf9c.js" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {margin: 0;}
+* {box-sizing: border-box;}
+
+ul.topnav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #000000d7;
+}
+
+ul.topnav li {float: left;}
+
+ul.topnav li a {
+  display: block;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul.topnav li a:hover:not(.active) {background-color: #000000;}
+
+ul.topnav li a.active {background-color: #04AA6D;}
+
+ul.topnav li.right {float: right;}
+
+@media screen and (max-width: 600px) {
+  ul.topnav li.right, 
+  ul.topnav li {float: none;}
+}
+.topnav input[type=text] {
+  float: right;
+  padding: 6px;
+  margin-top: 8px;
+  margin-right: 16px;
+  border: none;
+  font-size: 17px;
+}
+
+@media screen and (max-width: 600px) {
+  .topnav a, .topnav input[type=text] {
+    float: none;
+    display: block;
+    text-align: left;
+    width: 100%;
+    margin: 0;
+    padding: 14px;
+  }
+  
+  .topnav input[type=text] {
+    border: 1px solid #ccc;  
+  }
+}
+</style>
+
+<ul class="topnav">
+  <li><a class="active" href="index.html"><span class="fa-sharp fa-solid fa-house fa-beat fa-xs"></span> Home</a></li>
+  <li><a href="histoire.html">Histoire de la Photographie</a></li>
+  <li><a href="NBlanc.html">En Noir et blanc</a></li>
+  <li><a href="couleur.html">En Couleur</a></li>
+  <li><a href="format.html">Format 24x36</a></li>
+  <li><a href="numérique.html">Photographie Numérique</a></li>
+  <li><a href="smartphone.html">Premier Smartphone</a></li>
+  <li class="right"><a href="allpages.html"><span class="fa-sharp fa-solid fa-circle-info"></span> All Pages</a>
+  </ul>
+</head>
+  <body>
+</body>
+</html>
